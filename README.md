@@ -2,6 +2,12 @@
 
 > **AurumLab** (*aurum* = gold) is a research lab for testing Gold (XAUUSD) trading strategies on real MT5 data before risking real money.
 
+## Trading concepts covered
+
+- **Price Action**: engulfing candles, swing highs and lows, retracement entries
+- **ICT / Smart Money Concepts**: market structure (BOS), extreme order blocks, liquidity sweeps
+- **Volume**: tick-volume filter on the engulfing candle
+
 Backtester for XAUUSD (Gold) using MT5-exported data (H1, M15, M5, about 5 years).
 
 ## Chalane ka tareeqa
@@ -63,7 +69,7 @@ The rules leave a few things open, so these defaults are used: the limit order i
 
 ## About the author
 
-**Iqbal Hassan**, AI developer and Forex & Gold (XAUUSD) trader with **3+ years of experience** in the market and a **profitable trading record**. AurumLab is the tool I use to test my own strategy ideas on years of real data before taking them live.
+**Iqbal Hassan**, AI developer and Forex & Gold (XAUUSD) trader with **3+ years of experience** in the market and a **profitable trading record**. My trading style combines **Price Action**, **ICT concepts** and **Volume analysis**. AurumLab is the tool I use to test my own strategy ideas on years of real data before taking them live.
 
 GitHub: [@iqbal-hashmi](https://github.com/iqbal-hashmi) · Free tools: [OpenBuild Hub](https://openbuildhub.vercel.app)
 
