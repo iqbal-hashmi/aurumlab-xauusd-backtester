@@ -1,4 +1,6 @@
-# XAUUSD Strategy Backtester
+# AurumLab: XAUUSD Strategy Backtester
+
+> **AurumLab** (*aurum* = gold) is a research lab for testing Gold (XAUUSD) trading strategies on real MT5 data before risking real money.
 
 Backtester for XAUUSD (Gold) using MT5-exported data (H1, M15, M5, about 5 years).
 
@@ -56,3 +58,13 @@ Strict rules (`smc_ob.py`):
 4. Limit order at the engulfing open, SL at the engulfing wick (setup skipped if > 50 pips = $5), TP 1:3. The trade is closed in loss when an H1 candle closes beyond the wick. If a candle takes the wick's liquidity but closes back inside, the SL moves to that candle's wick (normal stop) after it closes. TP is checked on M15.
 
 The rules leave a few things open, so these defaults are used: the limit order is valid for one H1 candle, only one trade at a time, and setups with a 0 wick distance are skipped. `--hard-sl` exists only for comparison and is not part of the rules.
+
+---
+
+## About the author
+
+**Iqbal Hassan**, AI developer and Forex & Gold (XAUUSD) trader with **3+ years of experience** in the market and a **profitable trading record**. AurumLab is the tool I use to test my own strategy ideas on years of real data before taking them live.
+
+GitHub: [@iqbal-hashmi](https://github.com/iqbal-hashmi) · Free tools: [OpenBuild Hub](https://openbuildhub.vercel.app)
+
+> Backtest results are not a guarantee of future profits. Trading Forex and Gold carries real risk; test on a demo account first.
